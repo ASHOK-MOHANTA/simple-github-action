@@ -1,13 +1,13 @@
 name: Second Workflow
-on: push:
-  jobs:
-     hello-job:
-        runs-on: ubuntu-latest
-        steps:
-          - name: "Well Come"
-          run: echo "Well Come to Second Workflow"
-     buy-job:
-        runs-on: ubuntu-latest
-        steps:
-          - name: "Well Come by job"
-          run: echo " by by job"
+on: push
+jobs:
+  hello-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Well Come"
+        run: echo "Well Come to Second Workflow"
+  buy-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Well Come by job"
+        run: echo " by by job"
